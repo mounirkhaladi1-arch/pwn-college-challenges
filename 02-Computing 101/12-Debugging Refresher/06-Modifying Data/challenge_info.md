@@ -32,4 +32,5 @@ continue
 # 2. Launch challenge binary, then source solve.gdb inside GDB
 /challenge/embryogdb_level6
 source solve.gdb
+c
 ```
