@@ -17,20 +17,20 @@
 ## 💻 Session Workflow (`solve.gdb` & `gdb` Commands)
 
 ```text
-# 1. Example GDB script (solve.gdb)
 start
-break *main+0x316
+break *main+798 
 commands
   silent
-  set $rand_val = *(unsigned long long*)($rbp-0x38)
-  printf "Random value: 0x%llx\n", $rand_val
+  printf "Random value: 0x%llx\n", *(unsigned long long*)($rbp-0x18)
   continue
 end
 continue
+
 ```
 
 ```text
 # 2. Launch challenge binary, then source solve.gdb inside GDB
 /challenge/embryogdb_level5
 source solve.gdb
+c
 ```
