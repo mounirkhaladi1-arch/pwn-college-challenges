@@ -1,4 +1,4 @@
-# Challenge Documentation: embryogdb_level4
+# Challenge Documentation: setting breakpoints
 
 ## 🛠️ Challenge Overview & Target Track
 - **Module:** debugging-refresher
