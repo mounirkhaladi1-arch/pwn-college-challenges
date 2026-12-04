@@ -1,0 +1,9 @@
+# 1. Example GDB script (solve.gdb)
+start
+break *main+0x29e
+commands
+  silent
+  set *(unsigned long long*)($rbp-0x10) = *(unsigned long long*)($rbp-0x18)
+  continue
+end
+continue
