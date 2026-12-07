@@ -23,7 +23,7 @@
 echo -n "mmbeqcvt" > okeu
 
 # 2. Run the challenge check
-/challenge/runme
+cat okeu | /challenge/runme
 ```
 
 ---
