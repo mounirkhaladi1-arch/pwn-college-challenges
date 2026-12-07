@@ -2,16 +2,16 @@
 
 This repository serves as my comprehensive, continuous engineering archive documenting my solutions, customized scripts, and technical progression across various specialized dojos on the **pwn.college** educational platform.
 
-The workspace is designed to scale dynamically; it acts as a central repository for structural computer infrastructure solutions, Linux environment controls, low-level architecture modules, and future advanced exploitation/defensive domains as I continuously progress.
+The workspace is designed to scale dynamically; it acts as a central repository for structural computer infrastructure solutions, low-level architecture modules, program interaction, and future advanced exploitation/defensive domains as I continuously progress.
 
 ---
 
 ## 📂 Repository Architecture & Track Management
 
-The repository is organized by specific dojo topics, scaling from foundational system interaction to deep operating system mechanics and assembly-level logic:
+The repository is organized by specific dojo topics, scaling from foundational assembly-level logic to program interaction and binary mechanics:
 
-* 📁 `Linux Luminarium/` – Challenges focusing on core Linux file structures, shell automation, environment variable management, and privilege routing.
-* 📁 `Computing 101/` – Challenges covering infrastructure logic, assembly-level computation architectures, stack memory execution, and customized manual control algorithms.
+* 📁 `02-Computing 101/` – Challenges covering infrastructure logic, assembly-level computation architectures, stack memory execution, and customized manual control algorithms.
+* 📁 `03-Playing with Programs/` – Challenges focusing on program interaction, data encodings, process execution, I/O redirection, and binary analysis.
 * 📁 *(Future Dojos)* – Upcoming security tracks, sandboxing, and advanced computer engineering frameworks will be added systematically as independent directories.
 
 ---
